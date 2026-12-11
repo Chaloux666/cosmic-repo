@@ -4,7 +4,7 @@
 
 **A documentary entry preserved with its original MIT license.**
 
-[Research Lab](https://github.com/Chaloux666/michael-chaloux-stark) · [Project atlas](https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/PROJECTS.md) · [Related research](https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/PROJECTS.md) · [Reproducibility](https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/METHOD.md)
+[Research Lab](https://github.com/Chaloux666/michael-chaloux-stark) · [Project atlas](https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/PROJECTS.md) · [Reproducibility](https://github.com/Chaloux666/michael-chaloux-stark/blob/main/research/METHOD.md)
 
 ## Historical project description
 
