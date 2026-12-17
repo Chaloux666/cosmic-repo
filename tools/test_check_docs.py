@@ -38,5 +38,22 @@ class DocumentationGuardTests(unittest.TestCase):
     def test_missing_local_file(self):
         self.assertTrue(self.check("MISSING.md")["errors"])
 
+
+class ArchiveTests(unittest.TestCase):
+    def test_relative_links_from_nested_documentation(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            subprocess.run(["git", "init", "-q", d], check=True)
+            page = root / "docs/audits/README.md"
+            page.parent.mkdir(parents=True)
+            (root / "LICENSE").write_text("MIT\n")
+            page.write_text("[License](../../LICENSE) [Record](record.json)\n")
+            subprocess.run(["git", "add", "-A"], cwd=d, check=True)
+            self.assertEqual(audit(root)["errors"], ["docs/audits/README.md: missing local target: docs/audits/record.json"])
+            (page.parent / "record.json").write_text("{}\n")
+            subprocess.run(["git", "add", "-A"], cwd=d, check=True)
+            self.assertEqual(audit(root)["errors"], [])
+
+
 if __name__ == "__main__":
     unittest.main()
