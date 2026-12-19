@@ -20,3 +20,5 @@ Explore the [public reference lab](https://github.com/Chaloux666/michael-chaloux
 ## Qualification and contribution
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for reproducible contributions and [SECURITY.md](SECURITY.md) for private reporting. The documentation workflow checks tracked local links and UTF-8 text; it does not certify experimental claims or external links.
+
+[Archive history and verification commands](docs/audits/README.md)

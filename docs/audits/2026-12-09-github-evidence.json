@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "repository": "Chaloux666/cosmic-repo",
+  "scope": "GitHub API observations before this evidence commit; no local test execution or independent review implied.",
+  "main": {
+    "sha": "93d74326d5e93ffe347679d225e80c206afa2ca2",
+    "protected_reported": false,
+    "required_status_checks_reported": []
+  },
+  "open_pr_numbers": [
+    4,
+    3
+  ],
+  "draft_pr_numbers": [
+    4
+  ],
+  "audit_baseline": {
+    "pr": 4,
+    "head_sha": "85ebb88fcf4c6023611f8e072cc5544278d8c4ad",
+    "successful_run_ids": [
+      48205130496,
+      48205092086
+    ]
+  },
+  "security_candidate": {
+    "pr": 3,
+    "head_sha": "7ed3ab4eb6516da86badaa8ba8c08f05572285e8",
+    "successful_run_ids": [
+      48191294812,
+      48191282848
+    ],
+    "submitted_reviews": 0,
+    "merge_authorized_by_this_record": false
+  },
+  "qualification_gates": [
+    "Review exact PR #3 head before integration.",
+    "Distinguish documentation integrity from executable or scientific evidence.",
+    "Check existing LICENSE scope against imported material; compare shared documentation tooling with SIGMA-FRACTAL before deciding whether to centralize."
+  ],
+  "global_gate": "Require current exact-head CI, independent review, applicable branch protection/ruleset verification and source/provenance review. No automatic merge. Recheck CI after this evidence commit; prior runs do not attest the new head.",
+  "source_urls": {
+    "main": "https://api.github.com/repos/Chaloux666/cosmic-repo/branches/main",
+    "pulls": "https://github.com/Chaloux666/cosmic-repo/pulls",
+    "actions": "https://github.com/Chaloux666/cosmic-repo/actions"
+  }
+}
